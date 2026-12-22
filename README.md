@@ -4,7 +4,7 @@ Vue 树形控件示例：面向多层级数据的勾选树，支持**父子联�
 
 ## 预览
 
-<https://listen80.github.io/vue-large-data-tree/>（构建产物在 `dist/`）
+<https://listen80.github.io/vue-large-data-tree/dist/index.html>（构建产物在 `dist/`；根路径为 README 介绍页）
 
 ## 功能
 

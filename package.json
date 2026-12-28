@@ -23,6 +23,7 @@
   },
   "eslintConfig": {
     "root": true,
+    "ignorePatterns": ["dist", "build", "node_modules"],
     "env": {
       "node": true
     },
